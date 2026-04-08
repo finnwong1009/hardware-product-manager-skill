@@ -1,31 +1,35 @@
-# hardware-product-manager-skill
+# 硬件产品经理 Skill
 
-A collaboration-focused skill package for experienced hardware and whole-product managers.
+这是一套给硬件产品经理用的 skill。
 
-This repository is built for hardware PM work that needs structure, not generic PM education. It helps turn scattered ideas, meeting notes, partial drafts, and strong product opinions into clean, circulation-ready outputs such as PRDs, milestone plans, gate reviews, risk summaries, and decision memos.
+它更适合已经有经验的人用。
+不是教你产品经理基础知识，
+而是帮你把想法、笔记、会议内容整理成清楚的文档。
 
-## What It Covers
+## 它能做什么
 
-- product framing and opportunity definition
-- market and competitor analysis
-- hardware PRD drafting and refinement
-- execution planning from PRD to workstreams and milestones
-- BOM, supplier, certification, and manufacturing risk review
-- EVT, DVT, PVT, and MP gate thinking
-- launch and post-launch planning
+- 帮你整理产品想法
+- 帮你写 PRD
+- 帮你拆执行计划
+- 帮你看 BOM、供应链、认证、量产风险
+- 帮你梳理 EVT、DVT、PVT、MP 阶段
+- 帮你把零散输入变成正式文档
 
-## What Makes It Different
+## 它的特点
 
-This skill assumes the user may already be an experienced hardware product manager.
+- 默认你自己有判断
+- 我主要帮你做结构化整理
+- 会区分事实、假设、需求、风险、待定问题
+- 会尽量保留你的原始想法和表达
 
-Instead of teaching PM basics, it acts like a high-leverage structuring partner:
+## 适合什么场景
 
-- organizes messy input into clear logic
-- separates facts, assumptions, requirements, risks, and open questions
-- preserves the user's product judgment and language
-- turns raw notes into formal documents the team can use
+- 你已经有很多想法，但比较乱
+- 你有会议纪要、聊天记录、碎片笔记
+- 你想快速整理成 PRD 或方案
+- 你想看当前项目是否真的准备好了
 
-## Repository Structure
+## 目录
 
 ```text
 skills/
@@ -36,24 +40,15 @@ skills/
       phase-gates.md
 ```
 
-## Main Files
+## 主要文件
 
 - `skills/hardware-product-manager/SKILL.md`
-  The core workflow and collaboration rules.
+  主 skill
 - `skills/hardware-product-manager/references/prd-template.md`
-  A hardware PRD template for structured product definition.
+  PRD 模板
 - `skills/hardware-product-manager/references/phase-gates.md`
-  A lightweight readiness reference for EVT, DVT, PVT, and MP reviews.
+  阶段评审参考
 
-## Best Fit
+## 怎么分享
 
-Use this skill when you want help with:
-
-- turning rough product thinking into a usable PRD
-- structuring meeting notes into action-ready output
-- pressure-testing hardware execution readiness
-- turning PM intuition into clearer documents and decision material
-
-## Sharing
-
-This repo is intended to be easy to share across teams. Teammates can review the skill directly in the repository or copy the `skills/hardware-product-manager/` folder into their own local skill library.
+把 `skills/hardware-product-manager/` 这个文件夹分享给同事就可以。
